@@ -1,0 +1,20 @@
+s_id,s_name,gender,class_section,attendance_pct,subject_1,subject_2,subject_3,subject_4,subject_5,average_marks
+1,Aarav Sharma,M,A,94,88,91,84,82,86.0,86.2
+2,Ananya Deshmukh,F,A,89,82,79,85,88,84.0,83.6
+3,Rohan Kulkarni,M,B,76,68,64,72,70,69.0,68.6
+4,Meera Joshi,F,B,96,92,94,89,87,90.0,90.4
+5,Kabir Patil,M,A,62,54,49,58,61,55.0,55.4
+6,Diya Nair,F,B,85,78,76,79,81,75.2,77.8
+7,Aditya Sawant,M,B,91,86,88,80,78,83.0,83.0
+8,Sneha Iyer,F,A,58,52,46,55,60,52.0,53.0
+9,Vikram Chavan,M,B,82,74,72,77,75,73.0,74.2
+10,Pooja Verma,F,A,90,85,83,82,84,86.0,84.0
+11,Siddhant More,M,B,67,60,68,89,79,90.0,77.2
+12,Riya Gokhale,F,B,95,90,92,88,91,89.0,90.0
+13,Omkar Gaikwad,M,A,73,66,88,98,76,56.0,76.8
+14,Nandini Pawar,F,A,100,56,76,78,90,99.0,79.8
+15,Arjun Bhatia,M,A,88,81,87,78,75,76.0,79.4
+16,Tanvi Shinde,F,B,64,57,53,60,62,58.0,58.0
+17,Pranav Menon,M,A,92,87,89,84,83,85.0,85.6
+18,Kavya Hegde,F,B,79,71,69,74,73,72.0,71.8
+19,Harshvardhan Rao,M,B,55,48,44,52,56,50.0,50.0
